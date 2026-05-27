@@ -1,0 +1,35 @@
+file ./a.out
+b dcl
+b dircl
+b get_token
+b main
+
+display *token
+display token 
+display tokentype
+display *out
+display out 
+display *name
+display name
+display datatype
+display *datatype
+run < tmp
+watch *token
+watch token
+watch *tokentype
+next
+next
+display *p
+display p
+display c
+next
+next
+display type
+watch *token
+watch token
+watch *tokentype
+watch *p
+watch p
+watch c
+
+

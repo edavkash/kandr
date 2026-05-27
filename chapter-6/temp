@@ -1,0 +1,3 @@
+#define BUF 10
+
+BUF
